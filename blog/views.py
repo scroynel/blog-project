@@ -6,6 +6,8 @@ from django.views import View
 from .forms import PostForm
 import logging
 
+from django.http import JsonResponse
+
 
 logger = logging.getLogger(__name__)
 
@@ -78,3 +80,19 @@ class CreateCommentView(View):
             )
             return redirect('main')
 
+
+class TogglePostLikeView(View):
+    def post(self, request, post_id):
+        post = get_object_or_404(Post, pk=post_id)
+
+        if post.likes.filter(pk=request.user.pk).exists():
+            post.likes.remove(request.user)
+            is_liked = False
+        else:
+            post.likes.add(request.user)
+            is_liked = True
+
+        return JsonResponse({
+            'is_liked': is_liked,
+            'likes_count': post.likes.count()
+        })

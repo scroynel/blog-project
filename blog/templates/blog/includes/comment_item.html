@@ -52,14 +52,6 @@
                 </div>
             </div>
 
-            <!-- Reply Button -->
-            <button
-                type="button"
-                onclick="document.getElementById('reply-{{ comment.pk }}').classList.toggle('hidden')"
-                class="text-xs font-medium text-gray-500 hover:text-indigo-600 mt-1">
-                Reply
-            </button>
-
             <!-- Reply Form -->
             <form
                 id="reply-{{ comment.pk }}"
