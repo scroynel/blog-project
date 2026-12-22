@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block title %}Page not found{% endblock %}
+
+{% block content %}
+<div class="max-w-6xl mx-auto px-4 py-8">
+  <div class="max-w-xl mx-auto">
+
+    <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center space-y-6">
+
+      <!-- Illustration -->
+      <div class="flex items-center justify-center space-x-2 select-none" role="img" aria-label="Error 404">
+        <span class="text-7xl font-extrabold tracking-tight text-gray-900" aria-hidden="true">4</span>
+        <span class="flex items-center justify-center w-16 h-16 rounded-full bg-indigo-50 ring-4 ring-indigo-100" aria-hidden="true">
+          <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+          </svg>
+        </span>
+        <span class="text-7xl font-extrabold tracking-tight text-gray-900" aria-hidden="true">4</span>
+      </div>
+
+      <!-- Message -->
+      <div class="space-y-2">
+        <h1 class="text-xl font-bold text-gray-900">Page not found</h1>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          The link may be mistyped, or the page may have been moved or deleted.
+        </p>
+        {% if request_path %}
+        <p class="pt-1">
+          <span class="inline-block max-w-full break-all text-xs font-mono text-gray-600 bg-gray-50 border border-gray-100 px-3 py-1.5 rounded-lg">
+            {{ request_path }}
+          </span>
+        </p>
+        {% endif %}
+      </div>
+
+      <!-- Actions -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2 border-t border-gray-100">
+        <a href="{% url 'main' %}" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium px-5 py-2.5 rounded-xl transition-colors mt-4">
+          Go to feed
+        </a>
+        <button type="button" onclick="history.back()" class="w-full sm:w-auto text-indigo-600 bg-indigo-50 hover:bg-indigo-100 text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors sm:mt-4">
+          Go back
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+{% endblock %}
