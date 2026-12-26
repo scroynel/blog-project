@@ -55,8 +55,12 @@
                             <!-- Custom Avatar with Preview -->
                             <div class="flex items-center space-x-4 mt-1 justify-center">
                                 <div class="relative w-14 h-14 rounded-full overflow-hidden bg-gray-100 border border-gray-300 flex items-center justify-center shrink-0 shadow-inner">
-                                    <img id="avatar-preview" src="#" alt="Preview" class="w-full h-full object-cover hidden">
-                                    <span id="avatar-placeholder" class="text-xs text-gray-400 font-medium">Avatar</span>
+                                    {% if user.avatar %}
+                                        <img id="avatar-preview" src="{{ user.avatar.url }}" alt="Preview" class="w-full h-full object-cover">
+                                    {% else %}
+                                        <img id="avatar-preview" src="#" alt="Preview" class="w-full h-full object-cover hidden">
+                                        <span id="avatar-placeholder" class="text-xs text-gray-400 font-medium">Avatar</span>
+                                    {% endif %}
                                 </div>
 
                                 <input 
