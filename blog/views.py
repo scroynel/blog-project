@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 class MainView(View):
     def get_context(self, request):
         create_post_form = PostForm()
-        posts = Post.objects.filter(author=request.user).select_related('author').prefetch_related('tags', 'likes', 'reposts', 'comments').annotate(likes_count=Count('likes'), reposts_count=Count('reposts'), comments_count=Count('comments')).order_by('-created_at')
+        posts = Post.objects.filter(author=request.user).select_related('author').prefetch_related('tags', 'likes', 'reposts', 'comments', 'comments__likes').annotate(likes_count=Count('likes', distinct=True), reposts_count=Count('reposts', distinct=True), comments_count=Count('comments', distinct=True)).order_by('-created_at')
         context = {
             'posts': posts,
             'posts_count': posts.count(), 
@@ -23,6 +23,7 @@ class MainView(View):
             'user_followers': request.user.followers.count(),
             'create_post_form': create_post_form
         }
+        
         return context
 
 
@@ -95,4 +96,21 @@ class TogglePostLikeView(View):
         return JsonResponse({
             'is_liked': is_liked,
             'likes_count': post.likes.count()
+        })
+
+
+class ToggleCommentLikeView(View):
+    def post(self, request, comment_id):
+        comment = get_object_or_404(Comment, pk=comment_id)
+        
+        if comment.likes.filter(pk=request.user.pk).exists():
+            comment.likes.remove(request.user)
+            is_liked = False
+        else:
+            comment.likes.add(request.user)
+            is_liked = True
+
+        return JsonResponse({
+            'is_liked': is_liked,
+            'likes_count': comment.likes.count()
         })
