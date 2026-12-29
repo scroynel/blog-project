@@ -82,6 +82,14 @@ class CreateCommentView(View):
             return redirect('main')
 
 
+class DeletePostView(View):
+    def post(self, request, post_id):
+        post = get_object_or_404(Post, pk=post_id)
+        print(f'Post {post.pk} deleted by user {request.user.pk} with description: {post.content}')
+        post.delete()
+        return redirect('main')
+
+
 class TogglePostLikeView(View):
     def post(self, request, post_id):
         post = get_object_or_404(Post, pk=post_id)

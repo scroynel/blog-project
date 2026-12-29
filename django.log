@@ -295813,3 +295813,1749 @@ INFO 2026-12-28 16:46:45,196 django.server "GET /blog/ HTTP/1.1" 200 266053
 INFO 2026-12-28 16:46:45,196 django.server "GET /blog/ HTTP/1.1" 200 266053
 INFO 2026-12-28 16:46:45,199 django.server - Broken pipe from ('127.0.0.1', 59293)
 INFO 2026-12-28 16:46:45,199 django.server - Broken pipe from ('127.0.0.1', 59293)
+INFO 2026-12-29 19:12:52,052 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:12:52,052 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:12:56,833 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:56,833 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:56,853 django.server "GET /media/avatars/keyboard_tilly_60_1.jpg HTTP/1.1" 304 0
+INFO 2026-12-29 19:12:56,853 django.server "GET /media/avatars/keyboard_tilly_60_1.jpg HTTP/1.1" 304 0
+INFO 2026-12-29 19:12:56,856 django.server "GET /static/css/dist/styles.css?v=1798571576 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:12:56,856 django.server "GET /static/css/dist/styles.css?v=1798571576 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:12:56,867 django.server "GET /static/blog/js/delete_modal.js HTTP/1.1" 304 0
+INFO 2026-12-29 19:12:56,867 django.server "GET /static/blog/js/likes.js HTTP/1.1" 304 0
+INFO 2026-12-29 19:12:56,867 django.server "GET /static/blog/js/delete_modal.js HTTP/1.1" 304 0
+INFO 2026-12-29 19:12:56,867 django.server "GET /static/blog/js/likes.js HTTP/1.1" 304 0
+INFO 2026-12-29 19:12:56,995 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:56,995 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:56,997 django.server - Broken pipe from ('127.0.0.1', 59466)
+INFO 2026-12-29 19:12:56,997 django.server - Broken pipe from ('127.0.0.1', 59466)
+WARNING 2026-12-29 19:12:57,010 django.request Not Found: /favicon.ico
+WARNING 2026-12-29 19:12:57,010 django.request Not Found: /favicon.ico
+WARNING 2026-12-29 19:12:57,011 django.server "GET /favicon.ico HTTP/1.1" 404 3939
+WARNING 2026-12-29 19:12:57,011 django.server "GET /favicon.ico HTTP/1.1" 404 3939
+INFO 2026-12-29 19:12:57,409 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:57,409 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:57,441 django.server "GET /static/css/dist/styles.css?v=1798571577 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:12:57,441 django.server "GET /static/css/dist/styles.css?v=1798571577 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:12:57,529 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:57,529 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:12:57,530 django.server - Broken pipe from ('127.0.0.1', 59470)
+INFO 2026-12-29 19:12:57,530 django.server - Broken pipe from ('127.0.0.1', 59470)
+INFO 2026-12-29 19:13:11,845 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:13:11,845 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:13:11,875 django.server "GET /static/css/dist/styles.css?v=1798571591 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:13:11,875 django.server "GET /static/css/dist/styles.css?v=1798571591 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:13:12,012 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:13:12,012 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:13:12,014 django.server - Broken pipe from ('127.0.0.1', 59476)
+INFO 2026-12-29 19:13:12,014 django.server - Broken pipe from ('127.0.0.1', 59476)
+INFO 2026-12-29 19:14:53,734 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:14:53,734 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:14:53,756 django.server "GET /static/css/dist/styles.css?v=1798571693 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:14:53,756 django.server "GET /static/css/dist/styles.css?v=1798571693 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:14:53,900 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:14:53,900 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:14:53,902 django.server - Broken pipe from ('127.0.0.1', 59485)
+INFO 2026-12-29 19:14:53,902 django.server - Broken pipe from ('127.0.0.1', 59485)
+INFO 2026-12-29 19:18:08,632 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:08,632 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:08,926 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:08,926 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:10,130 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:10,130 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:10,283 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:10,283 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:12,479 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:12,479 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:12,674 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:12,674 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:16,937 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:16,937 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:17,149 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:17,149 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:18,117 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:18,117 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:18,147 django.server "GET /static/css/dist/styles.css?v=1798571897 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:18:18,147 django.server "GET /static/css/dist/styles.css?v=1798571897 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:18:18,310 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:18,310 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:18,312 django.server - Broken pipe from ('127.0.0.1', 59601)
+INFO 2026-12-29 19:18:18,312 django.server - Broken pipe from ('127.0.0.1', 59601)
+INFO 2026-12-29 19:18:26,694 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:26,694 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:26,911 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:26,911 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:27,254 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:27,254 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:27,286 django.server "GET /static/css/dist/styles.css?v=1798571907 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:18:27,286 django.server "GET /static/css/dist/styles.css?v=1798571907 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:18:27,430 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:27,430 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:18:27,431 django.server - Broken pipe from ('127.0.0.1', 59620)
+INFO 2026-12-29 19:18:27,431 django.server - Broken pipe from ('127.0.0.1', 59620)
+INFO 2026-12-29 19:18:34,355 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:34,355 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:34,572 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:34,572 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:34,899 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:18:34,899 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:18:34,926 django.server "GET /static/css/dist/styles.css?v=1798571914 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:18:34,926 django.server "GET /static/css/dist/styles.css?v=1798571914 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:18:35,072 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:18:35,072 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:18:35,074 django.server - Broken pipe from ('127.0.0.1', 59637)
+INFO 2026-12-29 19:18:35,074 django.server - Broken pipe from ('127.0.0.1', 59637)
+INFO 2026-12-29 19:18:45,157 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:45,157 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:45,357 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:45,357 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:48,566 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:48,566 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:48,763 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:48,763 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:57,248 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:57,248 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:57,484 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:57,484 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:59,687 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:59,687 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:18:59,883 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:18:59,883 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:02,084 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:02,084 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:02,275 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:02,275 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:02,682 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:02,682 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:02,710 django.server "GET /static/css/dist/styles.css?v=1798571942 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:02,710 django.server "GET /static/css/dist/styles.css?v=1798571942 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:02,861 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:02,861 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:02,863 django.server - Broken pipe from ('127.0.0.1', 59760)
+INFO 2026-12-29 19:19:02,863 django.server - Broken pipe from ('127.0.0.1', 59760)
+INFO 2026-12-29 19:19:04,477 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:04,477 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:04,686 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:04,686 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:05,005 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:05,005 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:05,034 django.server "GET /static/css/dist/styles.css?v=1798571944 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:05,034 django.server "GET /static/css/dist/styles.css?v=1798571944 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:05,166 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:05,166 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:05,168 django.server - Broken pipe from ('127.0.0.1', 59776)
+INFO 2026-12-29 19:19:05,168 django.server - Broken pipe from ('127.0.0.1', 59776)
+INFO 2026-12-29 19:19:06,896 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:06,896 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:07,119 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:07,119 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:07,449 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:07,449 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:07,484 django.server "GET /static/css/dist/styles.css?v=1798571947 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:07,484 django.server "GET /static/css/dist/styles.css?v=1798571947 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:07,611 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:07,611 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 19:19:07,612 django.server - Broken pipe from ('127.0.0.1', 59792)
+INFO 2026-12-29 19:19:07,612 django.server - Broken pipe from ('127.0.0.1', 59792)
+INFO 2026-12-29 19:19:10,370 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:10,370 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:10,576 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:10,576 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:10,914 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:19:10,914 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:19:10,940 django.server "GET /static/css/dist/styles.css?v=1798571950 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:10,940 django.server "GET /static/css/dist/styles.css?v=1798571950 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:19:11,076 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:19:11,076 django.server "GET /blog/ HTTP/1.1" 200 266114
+INFO 2026-12-29 19:19:11,077 django.server - Broken pipe from ('127.0.0.1', 59809)
+INFO 2026-12-29 19:19:11,077 django.server - Broken pipe from ('127.0.0.1', 59809)
+INFO 2026-12-29 19:19:19,017 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:19,017 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:19,235 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:19,235 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:28,754 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:28,754 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:28,960 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:28,960 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:31,161 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:31,161 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:31,359 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:31,359 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:33,544 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:33,544 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:33,738 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:33,738 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:46,399 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:46,399 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:46,599 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:46,599 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:51,932 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:51,932 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:19:52,131 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:19:52,131 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:20:30,923 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:20:30,923 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:20:31,115 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:20:31,115 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:20:32,278 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:20:32,278 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:20:32,436 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:20:32,436 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:22:59,287 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:22:59,287 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:22:59,489 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:22:59,489 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:02,740 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:02,740 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:02,936 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:02,936 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:07,174 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:07,174 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:07,370 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:07,370 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:13,720 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:13,720 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:13,920 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:13,920 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:17,139 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:17,139 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:17,336 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:17,336 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:19,523 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:19,523 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:19,719 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:19,719 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:39,636 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:39,636 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:39,853 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:39,853 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:43,101 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:43,101 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:43,295 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:43,295 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:46,525 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:46,525 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:46,726 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:46,726 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:48,926 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:48,926 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:49,141 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:49,141 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:55,522 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:55,522 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:55,714 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:55,714 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:58,941 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:58,941 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:23:59,135 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:23:59,135 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:01,315 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:01,315 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:01,511 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:01,511 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:03,695 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:03,695 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:03,894 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:03,894 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:06,085 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:06,085 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:06,286 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:06,286 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:08,466 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:08,466 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:08,664 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:08,664 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:17,114 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:17,114 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:24:17,313 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:24:17,313 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:25:54,847 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:25:54,847 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:25:55,045 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:25:55,045 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:25:57,246 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:25:57,246 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:25:57,430 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:25:57,430 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:27:43,280 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:27:43,280 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:27:43,487 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:27:43,487 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:27:46,720 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:27:46,720 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:27:46,924 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:27:46,924 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:27:55,358 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:27:55,358 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:27:55,556 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:27:55,556 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:42:44,659 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:42:44,659 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:42:44,980 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:42:44,980 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:42:48,258 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:42:48,258 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:42:48,452 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:42:48,452 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:42:58,976 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:42:58,976 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:42:59,172 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:42:59,172 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:03,456 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:03,456 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:03,644 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:03,644 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:06,868 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:06,868 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:07,065 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:07,065 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:12,382 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:12,382 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:12,581 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:12,581 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:16,842 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:16,842 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:17,036 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:17,036 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:20,272 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:20,272 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:20,468 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:20,468 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:23,705 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:23,705 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:23,929 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:23,929 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:29,277 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:29,277 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:29,506 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:29,506 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:30,684 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:30,684 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 19:43:30,841 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:43:30,841 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:00,553 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:00,553 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:44:00,575 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:00,575 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:00,577 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:44:00,577 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:44:00,581 django.server "GET /static/css/dist/styles.css?v=1798573440 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:00,581 django.server "GET /static/css/dist/styles.css?v=1798573440 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:00,705 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:00,705 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,027 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,027 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:44:02,059 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:02,059 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:02,063 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:44:02,063 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:44:02,064 django.server "GET /static/css/dist/styles.css?v=1798573441 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:02,064 django.server "GET /static/css/dist/styles.css?v=1798573441 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:02,271 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,271 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,274 django.server - Broken pipe from ('127.0.0.1', 62892)
+INFO 2026-12-29 19:44:02,274 django.server - Broken pipe from ('127.0.0.1', 62892)
+INFO 2026-12-29 19:44:02,418 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,418 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,419 django.server - Broken pipe from ('127.0.0.1', 62874)
+INFO 2026-12-29 19:44:02,419 django.server - Broken pipe from ('127.0.0.1', 62874)
+INFO 2026-12-29 19:44:02,530 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,530 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:44:02,560 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:02,560 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:02,561 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:44:02,561 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:44:02,567 django.server "GET /static/css/dist/styles.css?v=1798573442 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:02,567 django.server "GET /static/css/dist/styles.css?v=1798573442 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:02,673 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,673 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:02,674 django.server - Broken pipe from ('127.0.0.1', 62896)
+INFO 2026-12-29 19:44:02,674 django.server - Broken pipe from ('127.0.0.1', 62896)
+INFO 2026-12-29 19:44:27,473 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:27,473 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:27,799 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:27,799 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:28,136 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:28,136 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:44:28,171 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:28,171 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:28,175 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:44:28,175 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:44:28,179 django.server "GET /static/css/dist/styles.css?v=1798573468 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:28,179 django.server "GET /static/css/dist/styles.css?v=1798573468 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:28,306 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:28,306 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:32,100 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:32,100 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:32,303 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:32,303 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:32,640 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:32,640 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:44:32,668 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:32,668 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:32,672 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:44:32,672 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:44:32,674 django.server "GET /static/css/dist/styles.css?v=1798573472 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:32,674 django.server "GET /static/css/dist/styles.css?v=1798573472 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:32,783 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:32,783 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:32,784 django.server - Broken pipe from ('127.0.0.1', 63058)
+INFO 2026-12-29 19:44:32,784 django.server - Broken pipe from ('127.0.0.1', 63058)
+INFO 2026-12-29 19:44:34,509 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:34,509 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:34,711 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:34,711 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:35,051 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:35,051 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:44:35,081 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:35,081 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:35,084 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:44:35,084 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:44:35,089 django.server "GET /static/css/dist/styles.css?v=1798573474 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:35,089 django.server "GET /static/css/dist/styles.css?v=1798573474 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:35,184 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:35,184 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:35,185 django.server - Broken pipe from ('127.0.0.1', 63086)
+INFO 2026-12-29 19:44:35,185 django.server - Broken pipe from ('127.0.0.1', 63086)
+INFO 2026-12-29 19:44:36,924 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:36,924 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:37,130 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:37,130 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:37,463 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:37,463 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:44:37,488 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:37,488 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:44:37,489 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:44:37,489 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:44:37,496 django.server "GET /static/css/dist/styles.css?v=1798573477 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:37,496 django.server "GET /static/css/dist/styles.css?v=1798573477 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:44:37,607 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:37,607 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:44:37,608 django.server - Broken pipe from ('127.0.0.1', 63107)
+INFO 2026-12-29 19:44:37,608 django.server - Broken pipe from ('127.0.0.1', 63107)
+INFO 2026-12-29 19:44:41,409 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:41,409 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:41,622 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:41,622 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:45,893 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:45,893 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:46,105 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:46,105 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:49,347 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:49,347 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:44:49,544 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:44:49,544 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:01,128 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:01,128 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:01,335 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:01,335 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:02,020 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:45:02,020 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:45:02,052 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:45:02,052 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:45:02,055 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:45:02,055 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:45:02,059 django.server "GET /static/css/dist/styles.css?v=1798573501 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:45:02,059 django.server "GET /static/css/dist/styles.css?v=1798573501 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:45:02,197 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:45:02,197 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:45:02,198 django.server - Broken pipe from ('127.0.0.1', 63339)
+INFO 2026-12-29 19:45:02,198 django.server - Broken pipe from ('127.0.0.1', 63339)
+INFO 2026-12-29 19:45:05,627 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:05,627 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:05,835 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:05,835 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:09,067 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:09,067 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:09,289 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:09,289 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:14,621 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:14,621 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:45:14,856 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:14,856 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:45:16,075 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:45:16,075 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:45:16,104 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:45:16,104 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:45:16,107 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:45:16,107 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:45:16,107 django.server - Broken pipe from ('127.0.0.1', 63495)
+INFO 2026-12-29 19:45:16,107 django.server - Broken pipe from ('127.0.0.1', 63495)
+INFO 2026-12-29 19:45:16,109 django.server "GET /static/css/dist/styles.css?v=1798573515 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:45:16,109 django.server "GET /static/css/dist/styles.css?v=1798573515 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:45:16,239 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:45:16,239 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:45:16,240 django.server - Broken pipe from ('127.0.0.1', 63501)
+INFO 2026-12-29 19:45:16,240 django.server - Broken pipe from ('127.0.0.1', 63501)
+INFO 2026-12-29 19:53:11,216 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:11,216 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:11,522 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:11,522 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:11,883 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:11,883 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:53:11,910 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:53:11,910 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:53:11,911 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:53:11,911 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:53:11,916 django.server "GET /static/css/dist/styles.css?v=1798573991 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:53:11,916 django.server "GET /static/css/dist/styles.css?v=1798573991 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:53:12,024 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:12,024 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:12,025 django.server - Broken pipe from ('127.0.0.1', 65272)
+INFO 2026-12-29 19:53:12,025 django.server - Broken pipe from ('127.0.0.1', 65272)
+INFO 2026-12-29 19:53:13,750 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:13,750 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:13,956 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:13,956 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:14,288 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:14,288 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:53:14,317 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:53:14,317 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:53:14,320 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:53:14,320 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:53:14,324 django.server "GET /static/css/dist/styles.css?v=1798573994 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:53:14,324 django.server "GET /static/css/dist/styles.css?v=1798573994 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:53:14,419 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:14,419 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:14,421 django.server - Broken pipe from ('127.0.0.1', 65298)
+INFO 2026-12-29 19:53:14,421 django.server - Broken pipe from ('127.0.0.1', 65298)
+INFO 2026-12-29 19:53:17,210 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:17,210 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:17,416 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:17,416 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:23,766 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:23,766 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 19:53:24,000 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:24,000 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 19:53:24,393 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:24,393 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:53:24,425 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:53:24,425 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:53:24,427 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:53:24,427 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:53:24,431 django.server "GET /static/css/dist/styles.css?v=1798574004 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:53:24,431 django.server "GET /static/css/dist/styles.css?v=1798574004 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:53:24,581 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:24,581 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:53:24,582 django.server - Broken pipe from ('127.0.0.1', 65427)
+INFO 2026-12-29 19:53:24,582 django.server - Broken pipe from ('127.0.0.1', 65427)
+INFO 2026-12-29 19:55:12,479 django.server "POST /blog/ HTTP/1.1" 302 0
+INFO 2026-12-29 19:55:12,479 django.server "POST /blog/ HTTP/1.1" 302 0
+INFO 2026-12-29 19:55:12,679 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:55:12,679 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 19:55:12,714 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:55:12,714 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 19:55:12,718 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 19:55:12,718 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 19:55:12,719 django.server "GET /static/css/dist/styles.css?v=1798574112 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:55:12,719 django.server "GET /static/css/dist/styles.css?v=1798574112 HTTP/1.1" 200 72622
+INFO 2026-12-29 19:55:12,875 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:55:12,875 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 19:55:12,876 django.server - Broken pipe from ('127.0.0.1', 49504)
+INFO 2026-12-29 19:55:12,876 django.server - Broken pipe from ('127.0.0.1', 49504)
+INFO 2026-12-29 20:00:59,475 django.server "POST /blog/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:00:59,475 django.server "POST /blog/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:00:59,778 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:00:59,778 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:00:59,811 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:00:59,811 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:00:59,816 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:00:59,816 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:00:59,818 django.server "GET /static/css/dist/styles.css?v=1798574459 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:00:59,818 django.server "GET /static/css/dist/styles.css?v=1798574459 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:01:00,037 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:01:00,037 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:01:00,038 django.server - Broken pipe from ('127.0.0.1', 50907)
+INFO 2026-12-29 20:01:00,038 django.server - Broken pipe from ('127.0.0.1', 50907)
+INFO 2026-12-29 20:02:08,884 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 20:02:08,884 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 20:02:49,178 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 20:02:49,178 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 20:02:59,662 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:02:59,662 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:02:59,687 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:02:59,687 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:02:59,688 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:02:59,688 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:02:59,697 django.server "GET /static/css/dist/styles.css?v=1798574579 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:02:59,697 django.server "GET /static/css/dist/styles.css?v=1798574579 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:02:59,834 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:02:59,834 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:02:59,835 django.server - Broken pipe from ('127.0.0.1', 51394)
+INFO 2026-12-29 20:02:59,835 django.server - Broken pipe from ('127.0.0.1', 51394)
+INFO 2026-12-29 20:03:14,884 django.server "POST /blog/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:03:14,884 django.server "POST /blog/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:03:15,050 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:15,050 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:03:15,081 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:15,081 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:15,083 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:03:15,083 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:03:15,083 django.server "GET /static/css/dist/styles.css?v=1798574594 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:15,083 django.server "GET /static/css/dist/styles.css?v=1798574594 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:15,217 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:15,217 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:15,218 django.server - Broken pipe from ('127.0.0.1', 51467)
+INFO 2026-12-29 20:03:15,218 django.server - Broken pipe from ('127.0.0.1', 51467)
+INFO 2026-12-29 20:03:23,517 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:23,517 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:03:23,547 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:23,547 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:23,552 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:03:23,552 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:03:23,554 django.server "GET /static/css/dist/styles.css?v=1798574603 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:23,554 django.server "GET /static/css/dist/styles.css?v=1798574603 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:23,705 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:23,705 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:23,706 django.server - Broken pipe from ('127.0.0.1', 51505)
+INFO 2026-12-29 20:03:23,706 django.server - Broken pipe from ('127.0.0.1', 51505)
+INFO 2026-12-29 20:03:24,301 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:24,301 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:03:24,333 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:24,333 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:24,336 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:03:24,336 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:03:24,337 django.server "GET /static/css/dist/styles.css?v=1798574604 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:24,337 django.server "GET /static/css/dist/styles.css?v=1798574604 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:24,459 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:24,459 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:24,460 django.server - Broken pipe from ('127.0.0.1', 51515)
+INFO 2026-12-29 20:03:24,460 django.server - Broken pipe from ('127.0.0.1', 51515)
+INFO 2026-12-29 20:03:24,784 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:24,784 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:03:24,812 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:24,812 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:24,813 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:03:24,813 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:03:24,919 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:24,919 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:24,921 django.server - Broken pipe from ('127.0.0.1', 51519)
+INFO 2026-12-29 20:03:24,921 django.server - Broken pipe from ('127.0.0.1', 51519)
+INFO 2026-12-29 20:03:25,533 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:25,533 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:03:25,570 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:25,570 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:03:25,576 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:03:25,576 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:03:25,578 django.server "GET /static/css/dist/styles.css?v=1798574605 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:25,578 django.server "GET /static/css/dist/styles.css?v=1798574605 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:03:25,816 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:25,816 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:03:25,817 django.server - Broken pipe from ('127.0.0.1', 51531)
+INFO 2026-12-29 20:03:25,817 django.server - Broken pipe from ('127.0.0.1', 51531)
+WARNING 2026-12-29 20:05:05,175 django.request Method Not Allowed (GET): /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/
+WARNING 2026-12-29 20:05:05,175 django.request Method Not Allowed (GET): /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/
+WARNING 2026-12-29 20:05:05,176 django.server "GET /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/ HTTP/1.1" 405 0
+WARNING 2026-12-29 20:05:05,176 django.server "GET /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/ HTTP/1.1" 405 0
+WARNING 2026-12-29 20:05:11,359 django.request Method Not Allowed (GET): /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/
+WARNING 2026-12-29 20:05:11,359 django.request Method Not Allowed (GET): /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/
+WARNING 2026-12-29 20:05:11,361 django.server "GET /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/ HTTP/1.1" 405 0
+WARNING 2026-12-29 20:05:11,361 django.server "GET /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/ HTTP/1.1" 405 0
+INFO 2026-12-29 20:05:28,617 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:05:28,617 django.server "GET /blog/ HTTP/1.1" 200 270203
+WARNING 2026-12-29 20:05:28,651 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:05:28,651 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:05:28,656 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:05:28,656 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:05:28,658 django.server "GET /static/css/dist/styles.css?v=1798574728 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:05:28,658 django.server "GET /static/css/dist/styles.css?v=1798574728 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:05:28,841 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:05:28,841 django.server "GET /blog/ HTTP/1.1" 200 270203
+INFO 2026-12-29 20:05:28,842 django.server - Broken pipe from ('127.0.0.1', 52044)
+INFO 2026-12-29 20:05:28,842 django.server - Broken pipe from ('127.0.0.1', 52044)
+INFO 2026-12-29 20:07:45,672 django.server "GET /blog/ HTTP/1.1" 200 267216
+INFO 2026-12-29 20:07:45,672 django.server "GET /blog/ HTTP/1.1" 200 267216
+WARNING 2026-12-29 20:07:45,705 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:07:45,705 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:07:45,708 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:07:45,708 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:07:45,710 django.server "GET /static/css/dist/styles.css?v=1798574865 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:07:45,710 django.server "GET /static/css/dist/styles.css?v=1798574865 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:07:45,983 django.server "GET /blog/ HTTP/1.1" 200 267216
+INFO 2026-12-29 20:07:45,983 django.server "GET /blog/ HTTP/1.1" 200 267216
+INFO 2026-12-29 20:07:45,986 django.server - Broken pipe from ('127.0.0.1', 52596)
+INFO 2026-12-29 20:07:45,986 django.server - Broken pipe from ('127.0.0.1', 52596)
+INFO 2026-12-29 20:07:49,920 django.server "GET /blog/ HTTP/1.1" 200 267245
+INFO 2026-12-29 20:07:49,920 django.server "GET /blog/ HTTP/1.1" 200 267245
+WARNING 2026-12-29 20:07:49,949 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:07:49,949 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:07:49,951 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:07:49,951 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:07:49,952 django.server "GET /static/css/dist/styles.css?v=1798574869 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:07:49,952 django.server "GET /static/css/dist/styles.css?v=1798574869 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:07:50,293 django.server "GET /blog/ HTTP/1.1" 200 267245
+INFO 2026-12-29 20:07:50,293 django.server "GET /blog/ HTTP/1.1" 200 267245
+INFO 2026-12-29 20:09:40,942 django.server "GET /blog/ HTTP/1.1" 200 267216
+INFO 2026-12-29 20:09:40,942 django.server "GET /blog/ HTTP/1.1" 200 267216
+WARNING 2026-12-29 20:09:40,982 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:09:40,982 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:09:40,984 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:09:40,984 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:09:40,986 django.server "GET /static/css/dist/styles.css?v=1798574980 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:09:40,986 django.server "GET /static/css/dist/styles.css?v=1798574980 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:09:41,184 django.server "GET /blog/ HTTP/1.1" 200 267216
+INFO 2026-12-29 20:09:41,184 django.server "GET /blog/ HTTP/1.1" 200 267216
+INFO 2026-12-29 20:09:41,185 django.server - Broken pipe from ('127.0.0.1', 51526)
+INFO 2026-12-29 20:09:41,185 django.server - Broken pipe from ('127.0.0.1', 51526)
+INFO 2026-12-29 20:09:45,169 django.server "GET /blog/ HTTP/1.1" 200 266520
+INFO 2026-12-29 20:09:45,169 django.server "GET /blog/ HTTP/1.1" 200 266520
+WARNING 2026-12-29 20:09:45,196 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:09:45,196 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:09:45,199 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:09:45,199 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:09:45,200 django.server "GET /static/css/dist/styles.css?v=1798574984 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:09:45,200 django.server "GET /static/css/dist/styles.css?v=1798574984 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:09:45,462 django.server "GET /blog/ HTTP/1.1" 200 266520
+INFO 2026-12-29 20:09:45,462 django.server "GET /blog/ HTTP/1.1" 200 266520
+INFO 2026-12-29 20:09:45,463 django.server - Broken pipe from ('127.0.0.1', 53087)
+INFO 2026-12-29 20:09:45,463 django.server - Broken pipe from ('127.0.0.1', 53087)
+INFO 2026-12-29 20:09:48,178 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 20:09:48,178 django.server "GET /blog/ HTTP/1.1" 200 266056
+WARNING 2026-12-29 20:09:48,208 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:09:48,208 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:09:48,211 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:09:48,211 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:09:48,212 django.server "GET /static/css/dist/styles.css?v=1798574988 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:09:48,212 django.server "GET /static/css/dist/styles.css?v=1798574988 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:09:48,335 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 20:09:48,335 django.server "GET /blog/ HTTP/1.1" 200 266056
+INFO 2026-12-29 20:09:48,336 django.server - Broken pipe from ('127.0.0.1', 53103)
+INFO 2026-12-29 20:09:48,336 django.server - Broken pipe from ('127.0.0.1', 53103)
+ERROR 2026-12-29 20:10:58,279 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 200, in render
+    template = context.template.engine.select_template(template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 228, in select_template
+    return self.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 602, in parse
+    raise self.error(token, e)
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 994, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 550, in parse
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Template: /Users/mal/programming/blog-project/blog/templates/blog/includes/delete_modal.html, Empty variable tag on line 8
+ERROR 2026-12-29 20:10:58,279 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 200, in render
+    template = context.template.engine.select_template(template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 228, in select_template
+    return self.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 602, in parse
+    raise self.error(token, e)
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 994, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 550, in parse
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Template: /Users/mal/programming/blog-project/blog/templates/blog/includes/delete_modal.html, Empty variable tag on line 8
+ERROR 2026-12-29 20:10:58,284 django.server "GET /blog/ HTTP/1.1" 500 302207
+ERROR 2026-12-29 20:10:58,284 django.server "GET /blog/ HTTP/1.1" 500 302207
+WARNING 2026-12-29 20:10:58,319 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:10:58,319 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:10:58,319 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:10:58,319 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+ERROR 2026-12-29 20:11:00,326 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 578, in parse
+    command = token.contents.split()[0]
+              ~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 200, in render
+    template = context.template.engine.select_template(template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 228, in select_template
+    return self.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 602, in parse
+    raise self.error(token, e)
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 994, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 580, in parse
+    raise self.error(token, "Empty block tag on line %d" % token.lineno)
+django.template.exceptions.TemplateSyntaxError: Template: /Users/mal/programming/blog-project/blog/templates/blog/includes/delete_modal.html, Empty block tag on line 8
+ERROR 2026-12-29 20:11:00,326 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 578, in parse
+    command = token.contents.split()[0]
+              ~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 200, in render
+    template = context.template.engine.select_template(template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 228, in select_template
+    return self.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 602, in parse
+    raise self.error(token, e)
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 994, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 580, in parse
+    raise self.error(token, "Empty block tag on line %d" % token.lineno)
+django.template.exceptions.TemplateSyntaxError: Template: /Users/mal/programming/blog-project/blog/templates/blog/includes/delete_modal.html, Empty block tag on line 8
+ERROR 2026-12-29 20:11:00,330 django.server "GET /blog/ HTTP/1.1" 500 308072
+ERROR 2026-12-29 20:11:00,330 django.server "GET /blog/ HTTP/1.1" 500 308072
+WARNING 2026-12-29 20:11:00,358 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:00,358 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:00,358 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:11:00,358 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+ERROR 2026-12-29 20:11:01,372 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 578, in parse
+    command = token.contents.split()[0]
+              ~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 200, in render
+    template = context.template.engine.select_template(template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 228, in select_template
+    return self.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 602, in parse
+    raise self.error(token, e)
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 994, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 580, in parse
+    raise self.error(token, "Empty block tag on line %d" % token.lineno)
+django.template.exceptions.TemplateSyntaxError: Template: /Users/mal/programming/blog-project/blog/templates/blog/includes/delete_modal.html, Empty block tag on line 8
+ERROR 2026-12-29 20:11:01,372 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 578, in parse
+    command = token.contents.split()[0]
+              ~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 200, in render
+    template = context.template.engine.select_template(template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 228, in select_template
+    return self.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 602, in parse
+    raise self.error(token, e)
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 994, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 580, in parse
+    raise self.error(token, "Empty block tag on line %d" % token.lineno)
+django.template.exceptions.TemplateSyntaxError: Template: /Users/mal/programming/blog-project/blog/templates/blog/includes/delete_modal.html, Empty block tag on line 8
+ERROR 2026-12-29 20:11:01,376 django.server "GET /blog/ HTTP/1.1" 500 308072
+ERROR 2026-12-29 20:11:01,376 django.server "GET /blog/ HTTP/1.1" 500 308072
+WARNING 2026-12-29 20:11:01,404 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:01,404 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:01,405 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:11:01,405 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+ERROR 2026-12-29 20:11:05,547 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 333, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/urls/resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for '' not found. '' is not a valid view function or pattern name.
+ERROR 2026-12-29 20:11:05,547 django.request Internal Server Error: /blog/
+Traceback (most recent call last):
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/blog/views.py", line 32, in get
+    return render(request, 'blog/main.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/shortcuts.py", line 27, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 174, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/loader_tags.py", line 211, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 176, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 333, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/base.py", line 1068, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/template/defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mal/programming/blog-project/env/lib/python3.12/site-packages/django/urls/resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for '' not found. '' is not a valid view function or pattern name.
+ERROR 2026-12-29 20:11:05,551 django.server "GET /blog/ HTTP/1.1" 500 303721
+ERROR 2026-12-29 20:11:05,551 django.server "GET /blog/ HTTP/1.1" 500 303721
+WARNING 2026-12-29 20:11:05,574 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:05,574 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:05,574 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:11:05,574 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:11:18,253 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:18,253 django.server "GET /blog/ HTTP/1.1" 200 267651
+WARNING 2026-12-29 20:11:18,284 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:18,284 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:18,286 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:11:18,286 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:11:18,289 django.server "GET /static/css/dist/styles.css?v=1798575078 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:18,289 django.server "GET /static/css/dist/styles.css?v=1798575078 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:18,517 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:18,517 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:18,518 django.server - Broken pipe from ('127.0.0.1', 53475)
+INFO 2026-12-29 20:11:18,518 django.server - Broken pipe from ('127.0.0.1', 53475)
+INFO 2026-12-29 20:11:20,387 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:20,387 django.server "GET /blog/ HTTP/1.1" 200 267651
+WARNING 2026-12-29 20:11:20,416 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:20,416 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:20,420 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:11:20,420 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:11:20,422 django.server "GET /static/css/dist/styles.css?v=1798575080 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:20,422 django.server "GET /static/css/dist/styles.css?v=1798575080 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:20,665 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:20,665 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:20,666 django.server - Broken pipe from ('127.0.0.1', 53487)
+INFO 2026-12-29 20:11:20,666 django.server - Broken pipe from ('127.0.0.1', 53487)
+INFO 2026-12-29 20:11:21,363 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:21,363 django.server "GET /blog/ HTTP/1.1" 200 267651
+WARNING 2026-12-29 20:11:21,392 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:21,392 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:21,394 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:11:21,394 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:11:21,396 django.server "GET /static/css/dist/styles.css?v=1798575081 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:21,396 django.server "GET /static/css/dist/styles.css?v=1798575081 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:21,662 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:21,662 django.server "GET /blog/ HTTP/1.1" 200 267651
+INFO 2026-12-29 20:11:21,663 django.server - Broken pipe from ('127.0.0.1', 53495)
+INFO 2026-12-29 20:11:21,663 django.server - Broken pipe from ('127.0.0.1', 53495)
+INFO 2026-12-29 20:11:33,592 django.server "POST /blog/posts/f3aaaffe-e255-4618-92ac-b0b51d34b7c6/like/ HTTP/1.1" 200 36
+INFO 2026-12-29 20:11:33,592 django.server "POST /blog/posts/f3aaaffe-e255-4618-92ac-b0b51d34b7c6/like/ HTTP/1.1" 200 36
+INFO 2026-12-29 20:11:35,210 django.server "POST /blog/posts/f3aaaffe-e255-4618-92ac-b0b51d34b7c6/like/ HTTP/1.1" 200 37
+INFO 2026-12-29 20:11:35,210 django.server "POST /blog/posts/f3aaaffe-e255-4618-92ac-b0b51d34b7c6/like/ HTTP/1.1" 200 37
+INFO 2026-12-29 20:11:41,174 django.server "POST /blog/posts/f3aaaffe-e255-4618-92ac-b0b51d34b7c6/delete/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:11:41,174 django.server "POST /blog/posts/f3aaaffe-e255-4618-92ac-b0b51d34b7c6/delete/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:11:41,485 django.server "GET /blog/ HTTP/1.1" 200 260426
+INFO 2026-12-29 20:11:41,485 django.server "GET /blog/ HTTP/1.1" 200 260426
+WARNING 2026-12-29 20:11:41,519 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:41,519 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:11:41,522 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:11:41,522 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:11:41,524 django.server "GET /static/css/dist/styles.css?v=1798575101 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:41,524 django.server "GET /static/css/dist/styles.css?v=1798575101 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:11:41,777 django.server "GET /blog/ HTTP/1.1" 200 260426
+INFO 2026-12-29 20:11:41,777 django.server "GET /blog/ HTTP/1.1" 200 260426
+INFO 2026-12-29 20:11:41,778 django.server - Broken pipe from ('127.0.0.1', 53584)
+INFO 2026-12-29 20:11:41,778 django.server - Broken pipe from ('127.0.0.1', 53584)
+INFO 2026-12-29 20:13:14,042 django.server "POST /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:13:14,042 django.server "POST /blog/posts/d1460ae2-1786-4d7e-bafe-a0d7d3233066/delete/ HTTP/1.1" 302 0
+INFO 2026-12-29 20:13:14,173 django.server "GET /blog/ HTTP/1.1" 200 234803
+INFO 2026-12-29 20:13:14,173 django.server "GET /blog/ HTTP/1.1" 200 234803
+WARNING 2026-12-29 20:13:14,202 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:13:14,202 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:13:14,204 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:13:14,204 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:13:14,208 django.server "GET /static/css/dist/styles.css?v=1798575194 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:13:14,208 django.server "GET /static/css/dist/styles.css?v=1798575194 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:13:14,348 django.server "GET /blog/ HTTP/1.1" 200 234803
+INFO 2026-12-29 20:13:14,348 django.server "GET /blog/ HTTP/1.1" 200 234803
