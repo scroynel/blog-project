@@ -297559,3 +297559,431 @@ INFO 2026-12-29 20:13:14,208 django.server "GET /static/css/dist/styles.css?v=17
 INFO 2026-12-29 20:13:14,208 django.server "GET /static/css/dist/styles.css?v=1798575194 HTTP/1.1" 200 72622
 INFO 2026-12-29 20:13:14,348 django.server "GET /blog/ HTTP/1.1" 200 234803
 INFO 2026-12-29 20:13:14,348 django.server "GET /blog/ HTTP/1.1" 200 234803
+INFO 2026-12-29 20:40:40,155 django.server "GET /blog/ HTTP/1.1" 200 234927
+INFO 2026-12-29 20:40:40,155 django.server "GET /blog/ HTTP/1.1" 200 234927
+WARNING 2026-12-29 20:40:40,186 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:40,186 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:40,188 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:40:40,188 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:40:40,189 django.server "GET /static/css/dist/styles.css?v=1798576840 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:40,189 django.server "GET /static/css/dist/styles.css?v=1798576840 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:40,356 django.server "GET /blog/ HTTP/1.1" 200 234927
+INFO 2026-12-29 20:40:40,356 django.server "GET /blog/ HTTP/1.1" 200 234927
+INFO 2026-12-29 20:40:40,357 django.server - Broken pipe from ('127.0.0.1', 60589)
+INFO 2026-12-29 20:40:40,357 django.server - Broken pipe from ('127.0.0.1', 60589)
+INFO 2026-12-29 20:40:51,715 django.server "GET /blog/ HTTP/1.1" 200 234981
+INFO 2026-12-29 20:40:51,715 django.server "GET /blog/ HTTP/1.1" 200 234981
+WARNING 2026-12-29 20:40:51,745 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:51,745 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:51,749 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:40:51,749 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:40:51,750 django.server "GET /static/css/dist/styles.css?v=1798576851 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:51,750 django.server "GET /static/css/dist/styles.css?v=1798576851 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:51,934 django.server "GET /blog/ HTTP/1.1" 200 234981
+INFO 2026-12-29 20:40:51,934 django.server "GET /blog/ HTTP/1.1" 200 234981
+INFO 2026-12-29 20:40:51,935 django.server - Broken pipe from ('127.0.0.1', 60643)
+INFO 2026-12-29 20:40:51,935 django.server - Broken pipe from ('127.0.0.1', 60643)
+INFO 2026-12-29 20:40:53,783 django.server "GET /blog/ HTTP/1.1" 200 234981
+INFO 2026-12-29 20:40:53,783 django.server "GET /blog/ HTTP/1.1" 200 234981
+WARNING 2026-12-29 20:40:53,814 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:53,814 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:53,817 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:40:53,817 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:40:53,818 django.server "GET /static/css/dist/styles.css?v=1798576853 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:53,818 django.server "GET /static/css/dist/styles.css?v=1798576853 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:53,949 django.server "GET /blog/ HTTP/1.1" 200 234981
+INFO 2026-12-29 20:40:53,949 django.server "GET /blog/ HTTP/1.1" 200 234981
+INFO 2026-12-29 20:40:53,950 django.server - Broken pipe from ('127.0.0.1', 60659)
+INFO 2026-12-29 20:40:53,950 django.server - Broken pipe from ('127.0.0.1', 60659)
+INFO 2026-12-29 20:40:55,886 django.server "GET /blog/ HTTP/1.1" 200 235035
+INFO 2026-12-29 20:40:55,886 django.server "GET /blog/ HTTP/1.1" 200 235035
+WARNING 2026-12-29 20:40:55,917 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:55,917 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:55,921 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:40:55,921 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:40:55,922 django.server "GET /static/css/dist/styles.css?v=1798576855 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:55,922 django.server "GET /static/css/dist/styles.css?v=1798576855 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:56,125 django.server "GET /blog/ HTTP/1.1" 200 235035
+INFO 2026-12-29 20:40:56,125 django.server "GET /blog/ HTTP/1.1" 200 235035
+INFO 2026-12-29 20:40:56,125 django.server - Broken pipe from ('127.0.0.1', 60673)
+INFO 2026-12-29 20:40:56,125 django.server - Broken pipe from ('127.0.0.1', 60673)
+INFO 2026-12-29 20:40:59,017 django.server "GET /blog/ HTTP/1.1" 200 235170
+INFO 2026-12-29 20:40:59,017 django.server "GET /blog/ HTTP/1.1" 200 235170
+WARNING 2026-12-29 20:40:59,050 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:59,050 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:40:59,054 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:40:59,054 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:40:59,055 django.server "GET /static/css/dist/styles.css?v=1798576858 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:59,055 django.server "GET /static/css/dist/styles.css?v=1798576858 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:40:59,249 django.server "GET /blog/ HTTP/1.1" 200 235170
+INFO 2026-12-29 20:40:59,249 django.server "GET /blog/ HTTP/1.1" 200 235170
+INFO 2026-12-29 20:40:59,249 django.server - Broken pipe from ('127.0.0.1', 60691)
+INFO 2026-12-29 20:40:59,249 django.server - Broken pipe from ('127.0.0.1', 60691)
+INFO 2026-12-29 20:41:02,148 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:41:02,148 django.server "GET /blog/ HTTP/1.1" 200 235278
+WARNING 2026-12-29 20:41:02,194 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:41:02,194 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:41:02,198 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:41:02,198 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:41:02,199 django.server "GET /static/css/dist/styles.css?v=1798576861 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:41:02,199 django.server "GET /static/css/dist/styles.css?v=1798576861 HTTP/1.1" 200 72622
+INFO 2026-12-29 20:41:02,413 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:41:02,413 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:41:56,893 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:41:56,893 django.server "GET /blog/ HTTP/1.1" 200 235278
+WARNING 2026-12-29 20:41:56,913 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:41:56,913 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:41:56,914 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:41:56,914 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:41:56,915 django.server "GET /static/css/dist/styles.css?v=1798576916 HTTP/1.1" 200 54909
+INFO 2026-12-29 20:41:56,915 django.server "GET /static/css/dist/styles.css?v=1798576916 HTTP/1.1" 200 54909
+INFO 2026-12-29 20:41:57,000 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:41:57,000 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:48,679 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:48,679 django.server "GET /blog/ HTTP/1.1" 200 235278
+WARNING 2026-12-29 20:43:48,707 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:43:48,707 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:43:48,708 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:43:48,708 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:43:48,708 django.server "GET /static/css/dist/styles.css?v=1798577028 HTTP/1.1" 200 54909
+INFO 2026-12-29 20:43:48,708 django.server "GET /static/css/dist/styles.css?v=1798577028 HTTP/1.1" 200 54909
+INFO 2026-12-29 20:43:48,818 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:48,818 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:48,819 django.server - Broken pipe from ('127.0.0.1', 61402)
+INFO 2026-12-29 20:43:48,819 django.server - Broken pipe from ('127.0.0.1', 61402)
+INFO 2026-12-29 20:43:58,039 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:58,039 django.server "GET /blog/ HTTP/1.1" 200 235278
+WARNING 2026-12-29 20:43:58,068 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:43:58,068 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:43:58,071 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:43:58,071 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:43:58,074 django.server "GET /static/css/dist/styles.css?v=1798577037 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:43:58,074 django.server "GET /static/css/dist/styles.css?v=1798577037 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:43:58,185 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:58,185 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:58,186 django.server - Broken pipe from ('127.0.0.1', 61444)
+INFO 2026-12-29 20:43:58,186 django.server - Broken pipe from ('127.0.0.1', 61444)
+INFO 2026-12-29 20:43:59,124 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:59,124 django.server "GET /blog/ HTTP/1.1" 200 235278
+WARNING 2026-12-29 20:43:59,140 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:43:59,140 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:43:59,143 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:43:59,143 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:43:59,143 django.server - Broken pipe from ('127.0.0.1', 61400)
+INFO 2026-12-29 20:43:59,143 django.server - Broken pipe from ('127.0.0.1', 61400)
+INFO 2026-12-29 20:43:59,144 django.server "GET /static/css/dist/styles.css?v=1798577039 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:43:59,144 django.server "GET /static/css/dist/styles.css?v=1798577039 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:43:59,254 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:59,254 django.server "GET /blog/ HTTP/1.1" 200 235278
+INFO 2026-12-29 20:43:59,255 django.server - Broken pipe from ('127.0.0.1', 61454)
+INFO 2026-12-29 20:43:59,255 django.server - Broken pipe from ('127.0.0.1', 61454)
+INFO 2026-12-29 20:44:01,227 django.server "GET /blog/ HTTP/1.1" 200 235251
+INFO 2026-12-29 20:44:01,227 django.server "GET /blog/ HTTP/1.1" 200 235251
+WARNING 2026-12-29 20:44:01,244 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:44:01,244 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:44:01,248 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:44:01,248 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:44:01,249 django.server "GET /static/css/dist/styles.css?v=1798577041 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:44:01,249 django.server "GET /static/css/dist/styles.css?v=1798577041 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:44:01,361 django.server "GET /blog/ HTTP/1.1" 200 235251
+INFO 2026-12-29 20:44:01,361 django.server "GET /blog/ HTTP/1.1" 200 235251
+INFO 2026-12-29 20:44:01,362 django.server - Broken pipe from ('127.0.0.1', 61474)
+INFO 2026-12-29 20:44:01,362 django.server - Broken pipe from ('127.0.0.1', 61474)
+INFO 2026-12-29 20:44:02,284 django.server "GET /blog/ HTTP/1.1" 200 235251
+INFO 2026-12-29 20:44:02,284 django.server "GET /blog/ HTTP/1.1" 200 235251
+WARNING 2026-12-29 20:44:02,318 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:44:02,318 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 20:44:02,319 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 20:44:02,319 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 20:44:02,319 django.server "GET /static/css/dist/styles.css?v=1798577042 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:44:02,319 django.server "GET /static/css/dist/styles.css?v=1798577042 HTTP/1.1" 200 54994
+INFO 2026-12-29 20:44:02,415 django.server "GET /blog/ HTTP/1.1" 200 235251
+INFO 2026-12-29 20:44:02,415 django.server "GET /blog/ HTTP/1.1" 200 235251
+INFO 2026-12-29 20:44:02,417 django.server - Broken pipe from ('127.0.0.1', 61486)
+INFO 2026-12-29 20:44:02,417 django.server - Broken pipe from ('127.0.0.1', 61486)
+INFO 2026-12-29 21:18:13,273 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:18:13,273 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:18:13,305 django.server "GET /static/css/dist/styles.css?v=1798579093 HTTP/1.1" 200 54994
+INFO 2026-12-29 21:18:13,305 django.server "GET /static/css/dist/styles.css?v=1798579093 HTTP/1.1" 200 54994
+WARNING 2026-12-29 21:18:13,315 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:18:13,315 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:18:13,316 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:18:13,316 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:18:13,428 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:18:13,428 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:18:13,430 django.server - Broken pipe from ('127.0.0.1', 53294)
+INFO 2026-12-29 21:18:13,430 django.server - Broken pipe from ('127.0.0.1', 53294)
+INFO 2026-12-29 21:20:50,409 django.server "GET /blog/ HTTP/1.1" 200 235316
+INFO 2026-12-29 21:20:50,409 django.server "GET /blog/ HTTP/1.1" 200 235316
+INFO 2026-12-29 21:20:50,433 django.server "GET /static/css/dist/styles.css?v=1798579250 HTTP/1.1" 200 54994
+INFO 2026-12-29 21:20:50,433 django.server "GET /static/css/dist/styles.css?v=1798579250 HTTP/1.1" 200 54994
+WARNING 2026-12-29 21:20:50,454 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:20:50,454 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:20:50,455 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:20:50,455 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:20:50,555 django.server "GET /blog/ HTTP/1.1" 200 235316
+INFO 2026-12-29 21:20:50,555 django.server "GET /blog/ HTTP/1.1" 200 235316
+INFO 2026-12-29 21:20:50,556 django.server - Broken pipe from ('127.0.0.1', 53930)
+INFO 2026-12-29 21:20:50,556 django.server - Broken pipe from ('127.0.0.1', 53930)
+INFO 2026-12-29 21:20:52,522 django.server "GET /blog/ HTTP/1.1" 200 235340
+INFO 2026-12-29 21:20:52,522 django.server "GET /blog/ HTTP/1.1" 200 235340
+INFO 2026-12-29 21:20:52,552 django.server "GET /static/css/dist/styles.css?v=1798579252 HTTP/1.1" 200 54994
+INFO 2026-12-29 21:20:52,552 django.server "GET /static/css/dist/styles.css?v=1798579252 HTTP/1.1" 200 54994
+WARNING 2026-12-29 21:20:52,563 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:20:52,563 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:20:52,564 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:20:52,564 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:20:52,671 django.server "GET /blog/ HTTP/1.1" 200 235340
+INFO 2026-12-29 21:20:52,671 django.server "GET /blog/ HTTP/1.1" 200 235340
+INFO 2026-12-29 21:20:52,672 django.server - Broken pipe from ('127.0.0.1', 53944)
+INFO 2026-12-29 21:20:52,672 django.server - Broken pipe from ('127.0.0.1', 53944)
+INFO 2026-12-29 21:20:55,657 django.server "GET /blog/ HTTP/1.1" 200 235380
+INFO 2026-12-29 21:20:55,657 django.server "GET /blog/ HTTP/1.1" 200 235380
+INFO 2026-12-29 21:20:55,682 django.server "GET /static/css/dist/styles.css?v=1798579255 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:20:55,682 django.server "GET /static/css/dist/styles.css?v=1798579255 HTTP/1.1" 200 55073
+WARNING 2026-12-29 21:20:55,716 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:20:55,716 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:20:55,717 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:20:55,717 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:20:55,787 django.server "GET /blog/ HTTP/1.1" 200 235380
+INFO 2026-12-29 21:20:55,787 django.server "GET /blog/ HTTP/1.1" 200 235380
+INFO 2026-12-29 21:20:55,788 django.server - Broken pipe from ('127.0.0.1', 53962)
+INFO 2026-12-29 21:20:55,788 django.server - Broken pipe from ('127.0.0.1', 53962)
+INFO 2026-12-29 21:21:09,247 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:09,247 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:09,294 django.server "GET /static/css/dist/styles.css?v=1798579269 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:21:09,294 django.server "GET /static/css/dist/styles.css?v=1798579269 HTTP/1.1" 200 55073
+WARNING 2026-12-29 21:21:09,304 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:09,304 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:09,307 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:21:09,307 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:21:09,426 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:09,426 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:10,181 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:21:10,181 django.server "GET /blog/ HTTP/1.1" 200 235260
+WARNING 2026-12-29 21:21:10,213 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:10,213 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:10,214 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:21:10,214 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:21:10,215 django.server "GET /static/css/dist/styles.css?v=1798579270 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:21:10,215 django.server "GET /static/css/dist/styles.css?v=1798579270 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:21:10,349 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:21:10,349 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:21:19,577 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:19,577 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:19,602 django.server "GET /static/css/dist/styles.css?v=1798579279 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:21:19,602 django.server "GET /static/css/dist/styles.css?v=1798579279 HTTP/1.1" 200 55073
+WARNING 2026-12-29 21:21:19,615 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:19,615 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:19,617 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:21:19,617 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:21:19,715 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:19,715 django.server "GET /blog/ HTTP/1.1" 200 235268
+INFO 2026-12-29 21:21:19,716 django.server - Broken pipe from ('127.0.0.1', 53959)
+INFO 2026-12-29 21:21:19,716 django.server - Broken pipe from ('127.0.0.1', 53959)
+INFO 2026-12-29 21:21:22,670 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:21:22,670 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:21:22,694 django.server "GET /static/css/dist/styles.css?v=1798579282 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:21:22,694 django.server "GET /static/css/dist/styles.css?v=1798579282 HTTP/1.1" 200 55073
+WARNING 2026-12-29 21:21:22,707 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:22,707 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:21:22,708 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:21:22,708 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:21:22,831 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:21:22,831 django.server "GET /blog/ HTTP/1.1" 200 235260
+INFO 2026-12-29 21:22:16,882 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:16,882 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:16,919 django.server "GET /static/css/dist/styles.css?v=1798579336 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:22:16,919 django.server "GET /static/css/dist/styles.css?v=1798579336 HTTP/1.1" 200 55073
+WARNING 2026-12-29 21:22:16,937 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:22:16,937 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:22:16,939 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:22:16,939 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:22:17,060 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:17,060 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:17,062 django.server - Broken pipe from ('127.0.0.1', 54317)
+INFO 2026-12-29 21:22:17,062 django.server - Broken pipe from ('127.0.0.1', 54317)
+INFO 2026-12-29 21:22:56,434 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:56,434 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:56,455 django.server "GET /static/css/dist/styles.css?v=1798579376 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:22:56,455 django.server "GET /static/css/dist/styles.css?v=1798579376 HTTP/1.1" 200 55073
+WARNING 2026-12-29 21:22:56,478 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:22:56,478 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:22:56,480 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:22:56,480 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:22:56,588 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:56,588 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:56,589 django.server - Broken pipe from ('127.0.0.1', 54482)
+INFO 2026-12-29 21:22:56,589 django.server - Broken pipe from ('127.0.0.1', 54482)
+INFO 2026-12-29 21:22:57,173 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:57,173 django.server "GET /blog/ HTTP/1.1" 200 235287
+WARNING 2026-12-29 21:22:57,206 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:22:57,206 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:22:57,208 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:22:57,208 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:22:57,211 django.server "GET /static/css/dist/styles.css?v=1798579377 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:22:57,211 django.server "GET /static/css/dist/styles.css?v=1798579377 HTTP/1.1" 200 55073
+INFO 2026-12-29 21:22:57,324 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:22:57,324 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:03,720 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:03,720 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:03,747 django.server "GET /static/css/dist/styles.css?v=1798579383 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:23:03,747 django.server "GET /static/css/dist/styles.css?v=1798579383 HTTP/1.1" 200 55158
+WARNING 2026-12-29 21:23:03,780 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:23:03,780 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:23:03,782 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:23:03,782 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:23:03,885 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:03,885 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:03,886 django.server - Broken pipe from ('127.0.0.1', 54488)
+INFO 2026-12-29 21:23:03,886 django.server - Broken pipe from ('127.0.0.1', 54488)
+INFO 2026-12-29 21:23:04,858 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:04,858 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:04,877 django.server "GET /static/css/dist/styles.css?v=1798579384 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:23:04,877 django.server "GET /static/css/dist/styles.css?v=1798579384 HTTP/1.1" 200 55158
+WARNING 2026-12-29 21:23:04,894 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:23:04,894 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:23:04,894 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:23:04,894 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:23:05,007 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:05,007 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:05,008 django.server - Broken pipe from ('127.0.0.1', 54531)
+INFO 2026-12-29 21:23:05,008 django.server - Broken pipe from ('127.0.0.1', 54531)
+INFO 2026-12-29 21:23:06,844 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:06,844 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:06,873 django.server "GET /static/css/dist/styles.css?v=1798579386 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:23:06,873 django.server "GET /static/css/dist/styles.css?v=1798579386 HTTP/1.1" 200 55158
+WARNING 2026-12-29 21:23:06,914 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:23:06,914 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:23:06,914 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:23:06,914 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:23:06,983 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:06,983 django.server "GET /blog/ HTTP/1.1" 200 235287
+INFO 2026-12-29 21:23:55,396 django.server "POST /blog/comments/8f32cd7e-fa7e-4314-a967-b73b1ccd2266/like/ HTTP/1.1" 200 36
+INFO 2026-12-29 21:23:55,396 django.server "POST /blog/comments/8f32cd7e-fa7e-4314-a967-b73b1ccd2266/like/ HTTP/1.1" 200 36
+INFO 2026-12-29 21:25:07,658 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:25:07,658 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:25:07,679 django.server "GET /static/css/dist/styles.css?v=1798579507 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:25:07,679 django.server "GET /static/css/dist/styles.css?v=1798579507 HTTP/1.1" 200 55158
+WARNING 2026-12-29 21:25:07,702 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:25:07,702 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:25:07,703 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:25:07,703 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:25:08,693 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:25:08,693 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:25:08,695 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:25:08,696 django.server "GET /static/css/dist/styles.css?v=1798579386 HTTP/1.1" 304 0
+WARNING 2026-12-29 21:25:08,695 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:25:08,696 django.server "GET /static/css/dist/styles.css?v=1798579386 HTTP/1.1" 304 0
+WARNING 2026-12-29 21:25:08,709 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:25:08,709 django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2026-12-29 21:25:08,711 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+WARNING 2026-12-29 21:25:08,711 django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4050
+INFO 2026-12-29 21:26:04,502 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:04,502 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:04,528 django.server "GET /static/css/dist/styles.css?v=1798579564 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:26:04,528 django.server "GET /static/css/dist/styles.css?v=1798579564 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:26:04,634 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:04,634 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:04,636 django.server - Broken pipe from ('127.0.0.1', 54548)
+INFO 2026-12-29 21:26:04,636 django.server - Broken pipe from ('127.0.0.1', 54548)
+INFO 2026-12-29 21:26:11,389 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:11,389 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:11,406 django.server "GET /static/css/dist/styles.css?v=1798579571 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:26:11,406 django.server "GET /static/css/dist/styles.css?v=1798579571 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:26:11,517 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:11,517 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:12,650 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:12,650 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:12,674 django.server "GET /static/css/dist/styles.css?v=1798579572 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:26:12,674 django.server "GET /static/css/dist/styles.css?v=1798579572 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:26:12,779 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:12,779 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:26:12,781 django.server - Broken pipe from ('127.0.0.1', 55103)
+INFO 2026-12-29 21:26:12,781 django.server - Broken pipe from ('127.0.0.1', 55103)
+INFO 2026-12-29 21:27:57,021 django.server "GET /blog/ HTTP/1.1" 200 235438
+INFO 2026-12-29 21:27:57,021 django.server "GET /blog/ HTTP/1.1" 200 235438
+INFO 2026-12-29 21:27:57,051 django.server "GET /static/css/dist/styles.css?v=1798579676 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:27:57,051 django.server "GET /static/css/dist/styles.css?v=1798579676 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:27:57,153 django.server "GET /blog/ HTTP/1.1" 200 235438
+INFO 2026-12-29 21:27:57,153 django.server "GET /blog/ HTTP/1.1" 200 235438
+INFO 2026-12-29 21:27:57,155 django.server - Broken pipe from ('127.0.0.1', 55115)
+INFO 2026-12-29 21:27:57,155 django.server - Broken pipe from ('127.0.0.1', 55115)
+INFO 2026-12-29 21:28:24,083 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:24,083 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:24,108 django.server "GET /static/css/dist/styles.css?v=1798579703 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:28:24,108 django.server "GET /static/css/dist/styles.css?v=1798579703 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:28:24,214 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:24,214 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:26,640 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:26,640 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:26,674 django.server "GET /static/css/dist/styles.css?v=1798579706 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:28:26,674 django.server "GET /static/css/dist/styles.css?v=1798579706 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:28:26,795 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:26,795 django.server "GET /blog/ HTTP/1.1" 200 235273
+INFO 2026-12-29 21:28:26,797 django.server - Broken pipe from ('127.0.0.1', 55130)
+INFO 2026-12-29 21:28:26,797 django.server - Broken pipe from ('127.0.0.1', 55130)
+INFO 2026-12-29 21:29:07,334 django.server "POST /blog/posts/a6d129d6-033b-4b7f-bf8b-6d53bdb65b25/like/ HTTP/1.1" 200 37
+INFO 2026-12-29 21:29:07,334 django.server "POST /blog/posts/a6d129d6-033b-4b7f-bf8b-6d53bdb65b25/like/ HTTP/1.1" 200 37
+INFO 2026-12-29 21:29:43,204 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:43,204 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:43,226 django.server "GET /static/css/dist/styles.css?v=1798579783 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:29:43,226 django.server "GET /static/css/dist/styles.css?v=1798579783 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:29:43,322 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:43,322 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:43,323 django.server - Broken pipe from ('127.0.0.1', 55140)
+INFO 2026-12-29 21:29:43,323 django.server - Broken pipe from ('127.0.0.1', 55140)
+INFO 2026-12-29 21:29:43,964 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:43,964 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:44,087 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:44,087 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:29:44,087 django.server - Broken pipe from ('127.0.0.1', 55143)
+INFO 2026-12-29 21:29:44,087 django.server - Broken pipe from ('127.0.0.1', 55143)
+INFO 2026-12-29 21:30:15,478 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,478 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,496 django.server "GET /static/css/dist/styles.css?v=1798579815 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:30:15,496 django.server "GET /static/css/dist/styles.css?v=1798579815 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:30:15,601 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,601 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,602 django.server - Broken pipe from ('127.0.0.1', 55155)
+INFO 2026-12-29 21:30:15,602 django.server - Broken pipe from ('127.0.0.1', 55155)
+INFO 2026-12-29 21:30:15,721 django.server - Broken pipe from ('127.0.0.1', 55158)
+INFO 2026-12-29 21:30:15,721 django.server - Broken pipe from ('127.0.0.1', 55158)
+INFO 2026-12-29 21:30:15,830 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,830 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,964 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,964 django.server "GET /blog/ HTTP/1.1" 200 235271
+INFO 2026-12-29 21:30:15,965 django.server - Broken pipe from ('127.0.0.1', 55161)
+INFO 2026-12-29 21:30:15,965 django.server - Broken pipe from ('127.0.0.1', 55161)
+INFO 2026-12-29 21:32:59,950 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:32:59,950 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:32:59,970 django.server "GET /static/css/dist/styles.css?v=1798579979 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:32:59,970 django.server "GET /static/css/dist/styles.css?v=1798579979 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:33:07,961 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 21:33:07,961 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 21:33:08,371 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:08,371 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:08,623 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:33:08,623 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:33:08,637 django.server "GET /static/css/dist/styles.css?v=1798579988 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:33:08,637 django.server "GET /static/css/dist/styles.css?v=1798579988 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:33:18,907 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 21:33:18,907 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 21:33:19,159 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:19,159 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:27,555 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 21:33:27,555 django.utils.autoreload /Users/mal/programming/blog-project/blog/views.py changed, reloading.
+INFO 2026-12-29 21:33:27,794 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:27,794 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:28,198 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:33:28,198 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:33:28,218 django.server "GET /static/css/dist/styles.css?v=1798580008 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:33:28,218 django.server "GET /static/css/dist/styles.css?v=1798580008 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:33:40,452 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 21:33:40,452 django.utils.autoreload /Users/mal/programming/blog-project/blog/urls.py changed, reloading.
+INFO 2026-12-29 21:33:40,798 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:40,798 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-12-29 21:33:41,081 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:33:41,081 django.server "GET /edit/blog_user/ HTTP/1.1" 200 8255
+INFO 2026-12-29 21:33:41,094 django.server "GET /static/css/dist/styles.css?v=1798580021 HTTP/1.1" 200 55158
+INFO 2026-12-29 21:33:41,094 django.server "GET /static/css/dist/styles.css?v=1798580021 HTTP/1.1" 200 55158
